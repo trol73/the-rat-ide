@@ -38,16 +38,22 @@ public class FileList {
             e.printStackTrace();
         }
         if (onlyExisted) {
-            list.removeIf(s -> !new File(s).exists());
+            list.removeIf(s -> !new File(withoutStartStar(s)).exists());
+        }
+    }
+
+    private static String withoutStartStar(String s) {
+        if (s.startsWith("*")) {
+            return s.substring(1);
+        } else {
+            return s;
         }
     }
 
     public void save(String path, String currentEditedFilePath) {
         try (FileWriter writer = new FileWriter(path)) {
             for (String s : list) {
-                if (s.startsWith("*")) {
-                    s = s.substring(1);
-                }
+                s = withoutStartStar(s);
                 if (s.equals(currentEditedFilePath)) {
                     s = "*" + s;
                 }

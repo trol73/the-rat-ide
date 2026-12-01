@@ -60,6 +60,8 @@ public interface SyntaxConstants {
 	 */
 	String SYNTAX_STYLE_ASSEMBLER_8085	= "text/asm8085";
 
+	String SYNTAX_STYLE_ASSEMBLER_VIPER	= "text/asmviper";
+
 	/**
 	 * Style for highlighting BBCode.
 	 */

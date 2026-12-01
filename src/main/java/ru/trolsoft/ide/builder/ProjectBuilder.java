@@ -126,8 +126,8 @@ public class ProjectBuilder {
     private static String detectListingSyntax(String path) {
         if (path.endsWith(".8080") || path.endsWith(".8085")) {
             return SyntaxConstants.SYNTAX_STYLE_ASSEMBLER_8085;
-        } else if (path.endsWith(".viper")) {
-            return SyntaxConstants.SYNTAX_STYLE_VIPER_RAT;
+        } else if (path.endsWith(".viper") || path.endsWith(".viperh")) {
+            return SyntaxConstants.SYNTAX_STYLE_ASSEMBLER_VIPER;
         } else {
             return SyntaxConstants.SYNTAX_STYLE_ASSEMBLER_AVR;
         }

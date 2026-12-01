@@ -391,6 +391,7 @@ public final class FileTypeUtil implements SyntaxConstants {
 		initFiltersImpl(map, SYNTAX_STYLE_ASSEMBLER_AVR, "*.asm", "*.s", "*.lss");
 		initFiltersImpl(map, SYNTAX_STYLE_ASSEMBLER_6502, "*.asm", "*.s");
 		initFiltersImpl(map, SYNTAX_STYLE_ASSEMBLER_8085, "*.asm", "*.s");
+		initFiltersImpl(map, SYNTAX_STYLE_ASSEMBLER_VIPER, "*.asm");
 		initFiltersImpl(map, SYNTAX_STYLE_ASSEMBLER_X86, "*.asm", "*.s");
 		initFiltersImpl(map, SYNTAX_STYLE_BBCODE, "*.bbc");
 		initFiltersImpl(map, SYNTAX_STYLE_C, "*.c", "*.h");

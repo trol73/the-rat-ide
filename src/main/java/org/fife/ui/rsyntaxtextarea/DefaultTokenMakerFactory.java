@@ -29,6 +29,7 @@ class DefaultTokenMakerFactory extends AbstractTokenMakerFactory implements Synt
 		putMapping(SYNTAX_STYLE_ASSEMBLER_X86,	pkg + "AssemblerX86TokenMaker");
 		putMapping(SYNTAX_STYLE_ASSEMBLER_6502,	pkg + "Assembler6502TokenMaker");
 		putMapping(SYNTAX_STYLE_ASSEMBLER_8085,	pkg + "Assembler8085TokenMaker");
+		putMapping(SYNTAX_STYLE_ASSEMBLER_VIPER,pkg + "AssemblerViperTokenMaker");
 		putMapping(SYNTAX_STYLE_ASSEMBLER_AVR,	pkg + "AssemblerAvrTokenMaker");
 		putMapping(SYNTAX_STYLE_I8085_RAT,	    pkg + "I8085RatTokenMaker");
 		putMapping(SYNTAX_STYLE_VIPER_RAT,	    pkg + "ViperRatTokenMaker");
