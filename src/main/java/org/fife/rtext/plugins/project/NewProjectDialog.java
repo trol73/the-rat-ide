@@ -171,6 +171,10 @@ public class NewProjectDialog extends AbstractEnterFileNameDialog implements Doc
                                 const KEY_RIGHT = 0x08
                                 const KEY_ENTER = 0x10
                                 
+                                const FONT_5x7   = 7
+                                const FONT_13x15 = 15
+                                
+                                
                                 inline proc uartRead() -> (b: r0) {
                                     syscall 0x00
                                 }
@@ -191,44 +195,76 @@ public class NewProjectDialog extends AbstractEnterFileNameDialog implements Doc
                                     syscall 0x04
                                 }
                                 
-                                inline proc drawRect(x: r0, y: r1, width: r2, height: r3) {
+                                inline proc setFont(font: r0) {
                                     syscall 0x05
                                 }
                                 
-                                inline proc fillRect(x: r0, y: r1, width: r2, height: r3) {
+                                inline proc drawRect(x: r0, y: r1, width: r2, height: r3) {
                                     syscall 0x06
                                 }
                                 
-                                inline proc drawCircle(x: r0, y: r1, r: r2) {
+                                inline proc fillRect(x: r0, y: r1, width: r2, height: r3) {
                                     syscall 0x07
                                 }
                                 
-                                inline proc fillCircle(x: r0, y: r1, r: r2) {
+                                inline proc drawCircle(x: r0, y: r1, r: r2) {
                                     syscall 0x08
                                 }
                                 
-                                inline proc drawChar(x: r0, y: r1, ch: r2) {
+                                inline proc fillCircle(x: r0, y: r1, r: r2) {
                                     syscall 0x09
                                 }
                                 
-                                inline proc fillChar(x: r0, y: r1, ch: r2) {
+                                inline proc drawLine(x0: r0, y0: r1, x1: r2, y1: r3) {
                                     syscall 0x0A
                                 }
                                 
-                                inline proc drawString(x: r0, y: r1, s: RX) {
+                                inline proc drawLineTo(x: r0, y: r1) {
                                     syscall 0x0B
                                 }
                                 
-                                inline proc fillString(x: r0, y: r1, s: RX) {
+                                inline proc drawCharXY(x: r0, y: r1, ch: r2) {
                                     syscall 0x0C
                                 }
                                 
-                                inline proc keyRead() -> (key: r0) {
+                                inline proc fillCharXY(x: r0, y: r1, ch: r2) {
                                     syscall 0x0D
                                 }
-
-                                inline proc keyWait() -> (key: r0) {
+                                
+                                inline proc drawChar(ch: r0) {
                                     syscall 0x0E
+                                }
+                                
+                                inline proc fillChar(ch: r0) {
+                                    syscall 0x0F
+                                }
+                                
+                                inline proc drawString(x: r0, y: r1, s: RX) {
+                                    syscall 0x10
+                                }
+                                
+                                inline proc fillString(x: r0, y: r1, s: RX) {
+                                    syscall 0x11
+                                }
+                                
+                                inline proc fillHexByte(x: r0, y: r1, b: r2) {
+                                    syscall 0x12
+                                }
+                                
+                                inline proc fillHexWord(x: r0, y: r1, w: RX) {
+                                    syscall 0x13
+                                }
+                                
+                                inline proc fillWord(x: r0, y: r1, w: RX) {
+                                    syscall 0x14
+                                }
+                                
+                                inline proc keyRead() -> (key: r0) {
+                                    syscall 0x15
+                                }
+                                
+                                inline proc keyWait() -> (key: r0) {
+                                    syscall 0x16
                                 }
                                 """);
             }
@@ -404,7 +440,7 @@ public class NewProjectDialog extends AbstractEnterFileNameDialog implements Doc
             }
             mainFiles.set(i, f);
         }
-        File root = mainFiles.get(0);
+        File root = mainFiles.getFirst();
 
         for (int i = 1; i < mainFiles.size(); i++) {
             File f = mainFiles.get(i);

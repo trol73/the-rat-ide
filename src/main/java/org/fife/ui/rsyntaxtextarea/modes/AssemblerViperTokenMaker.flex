@@ -335,11 +335,11 @@ Operator				= ("+"|"-"|"*"|"/"|"%"|"^"|"|"|"&"|"~"|"!"|"="|"<"|">")
     "INC"|"DEC"|"PUSH"|"POP"|
     "LOADI"|"STOREI"|"LOAD"|"STORE"|"NOT"|"IN"|"OUT"|
     "ROR"|"LSR"|"RET"|"ROL"|"LSL"|
-    "IJMP"|"ICALL"|"JMP"|"CALL"|"RJMPF"|"RJMPB"|"JPC"|"JPS"|
+    "IJMP"|"ICALL"|"JMP"|"CALL"|"RJMPF"|"RJMPB"|"RJMP"|"JPC"|"JPS"|
     "JNZ"|"JZ"|"JNC"|"JC"|"JVS"|"JVC"|"JP"|"JM"|
     "CALLNZ"|"CALLZ"|"CALLNC"|"CALLC"|"CALLVS"|"CALLVC"|"CALLP"|"CALLM"|
     "INCX"|"DECX"|"INCY"|"DECY"|"INCZ"|"DECZ"|
-    "HALT"|"BREAK"|"SEC"|"CLC"|"LPC"|"LPCP"|
+    "HALT"|"BRK"|"SEC"|"CLC"|"LPC"|"CPB"|
     "SYSCALL"|
     "mov"|"movi"|"nop"|
     "add"|"adc"|"sub"|"sbc"|"and"|"or"|"xor"|"cmp"|
@@ -347,11 +347,11 @@ Operator				= ("+"|"-"|"*"|"/"|"%"|"^"|"|"|"&"|"~"|"!"|"="|"<"|">")
     "inc"|"dec"|"push"|"pop"|
     "loadi"|"storei"|"load"|"store"|"not"|"in"|"out"|
     "ror"|"lsr"|"ret"|"rol"|"lsl"|
-    "ijmp"|"icall"|"jmp"|"call"|"rjmpf"|"rjmpb"|"jpc"|"jps"|
+    "ijmp"|"icall"|"jmp"|"call"|"rjmpf"|"rjmpb"|"rjmp"|"jpc"|"jps"|
     "jnz"|"jz"|"jnc"|"jc"|"jvs"|"jvc"|"jp"|"jm"|
     "callnz"|"callz"|"callnc"|"callc"|"callvs"|"callvc"|"callp"|"callm"|
     "incx"|"decx"|"incy"|"decy"|"incz"|"decz"|
-    "halt"|"break"|"sec"|"clc"|"lpc"|"lpcp"|
+    "halt"|"brk"|"sec"|"clc"|"lpc"|"cpb"|
     "syscall"						  { addToken(Token.CPU_INSTRUCTION); }
 }
 
