@@ -252,8 +252,8 @@ Register                = r0|r1|r2|r3|r4|r5|r6|r7|RX|RY|RZ
 
 	/* Keywords */
     "as"|"bitmask"|"break"|"continue"|"do"|"else"|"extern"|"goto"|"if"|
-    "inline"|"loop"|"mem"|"port"|"proc"|"return"|"saveregs"|"use"|"reuse"|"const"|"template"|
-    "var"|"while"|"struct"|"typedef"|"absolute"|"$org"|"$encoding"|"$output"|"$cleanup"|"$pad_to" 		{ addToken(Token.RESERVED_WORD); }
+    "inline"|"loop"|"mem"|"port"|"proc"|"return"|"saveregs"|"use"|"reuse"|"const"|"template"|"pin"|
+    "var"|"while"|"struct"|"typedef"|"absolute"|"$org"|"$encoding"|"$output"|"$cleanup"|"$pad_to"|"$chip_size" 		{ addToken(Token.RESERVED_WORD); }
 
       /* Keywords 2 (just an optional set of keywords colored differently) */
       "high"|"low"|"sizeof"|"signed" { addToken(Token.RESERVED_WORD_2); }
@@ -263,7 +263,7 @@ Register                = r0|r1|r2|r3|r4|r5|r6|r7|RX|RY|RZ
     "MOV"|"MOVI"|"NOP"|
     "ADD"|"ADC"|"SUB"|"SBC"|"AND"|"OR"|"XOR"|"CMP"|
     "SUBI"|"ORI"|"CMPI"|"ADDI"|"XORI"|"SBCI"|"ANDI"|
-    "INC"|"DEC"|"PUSH"|"POP"|
+    "INC"|"DEC"|"PUSH"|"POP"|"PUSHA"|"POPA"|
     "LOADI"|"STOREI"|"LOAD"|"STORE"|"NOT"|"IN"|"OUT"|
     "ROR"|"LSR"|"RET"|"ROL"|"LSL"|
     "IJMP"|"ICALL"|"JMP"|"CALL"|"RJMPF"|"RJMPB"|"RJMP"|"JPC"|"JPS"|
@@ -275,7 +275,7 @@ Register                = r0|r1|r2|r3|r4|r5|r6|r7|RX|RY|RZ
     "mov"|"movi"|"nop"|
     "add"|"adc"|"sub"|"sbc"|"and"|"or"|"xor"|"cmp"|
     "subi"|"ori"|"cmpi"|"addi"|"xori"|"sbci"|"andi"|
-    "inc"|"dec"|"push"|"pop"|
+    "inc"|"dec"|"push"|"pop"|"pusha"|"popa"|
     "loadi"|"storei"|"load"|"store"|"not"|"in"|"out"|
     "ror"|"lsr"|"ret"|"rol"|"lsl"|
     "ijmp"|"icall"|"jmp"|"call"|"rjmpf"|"rjmpb"|"rjmp"|"jpc"|"jps"|

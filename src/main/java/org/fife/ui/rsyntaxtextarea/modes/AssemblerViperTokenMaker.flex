@@ -332,7 +332,7 @@ Operator				= ("+"|"-"|"*"|"/"|"%"|"^"|"|"|"&"|"~"|"!"|"="|"<"|">")
     "MOV"|"MOVI"|"NOP"|
     "ADD"|"ADC"|"SUB"|"SBC"|"AND"|"OR"|"XOR"|"CMP"|
     "SUBI"|"ORI"|"CMPI"|"ADDI"|"XORI"|"SBCI"|"ANDI"|
-    "INC"|"DEC"|"PUSH"|"POP"|
+    "INC"|"DEC"|"PUSH"|"POP"|"PUSHA"|"POPA"|
     "LOADI"|"STOREI"|"LOAD"|"STORE"|"NOT"|"IN"|"OUT"|
     "ROR"|"LSR"|"RET"|"ROL"|"LSL"|
     "IJMP"|"ICALL"|"JMP"|"CALL"|"RJMPF"|"RJMPB"|"RJMP"|"JPC"|"JPS"|
@@ -344,7 +344,7 @@ Operator				= ("+"|"-"|"*"|"/"|"%"|"^"|"|"|"&"|"~"|"!"|"="|"<"|">")
     "mov"|"movi"|"nop"|
     "add"|"adc"|"sub"|"sbc"|"and"|"or"|"xor"|"cmp"|
     "subi"|"ori"|"cmpi"|"addi"|"xori"|"sbci"|"andi"|
-    "inc"|"dec"|"push"|"pop"|
+    "inc"|"dec"|"push"|"pop"|"pusha"|"popa"|
     "loadi"|"storei"|"load"|"store"|"not"|"in"|"out"|
     "ror"|"lsr"|"ret"|"rol"|"lsl"|
     "ijmp"|"icall"|"jmp"|"call"|"rjmpf"|"rjmpb"|"rjmp"|"jpc"|"jps"|
